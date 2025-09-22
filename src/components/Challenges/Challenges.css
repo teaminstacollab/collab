@@ -1,0 +1,43 @@
+.challenges-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 4rem;
+  text-align: left;
+}
+
+.challenge-card {
+  background-color: var(--card-bg-light);
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid #fee2e2;
+}
+
+.challenge-card h3 {
+  font-size: 1.5rem;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.challenge-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.challenge-list li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  color: var(--secondary-text);
+}
+
+.challenge-icon {
+  color: #ef4444; /* Red color for 'x' */
+  font-size: 1.2rem;
+  margin-right: 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .challenges-grid { grid-template-columns: 1fr; }
+}

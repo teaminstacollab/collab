@@ -1,0 +1,27 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 0;
+}
+
+.nav-logo {
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+.nav-links a {
+  margin: 0 1rem;
+  color: var(--secondary-text);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--primary-text);
+}
+
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+}
